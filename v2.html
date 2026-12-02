@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Родовід Пачесних</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--blue:#006FE5;--mute:#6b6b6b;--line:#e6e6e6;--soft:#f5f5f5}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:'Geist',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--ink)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+header.top nav a{margin-left:28px}
+header.top nav a.on{color:var(--blue)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.04em;padding:3px 10px;border-radius:20px;border:1px solid var(--ink);text-transform:lowercase}
+.tag.doc{background:var(--ink);color:var(--paper)}
+.tag.ver{border-style:dashed}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+/* обкладинка */
+.hero{padding:96px 0 48px}
+.hero h1{font-size:clamp(48px,9vw,128px);line-height:.92;letter-spacing:-.045em;font-weight:500;margin:18px 0 0}
+.hero h1 span{color:var(--blue)}
+.hero p.lead{max-width:560px;font-size:18px;line-height:1.55;margin:36px 0 0;color:#222}
+.timeline{margin:72px 0 0;position:relative;height:120px}
+.timeline .axis{position:absolute;left:0;right:0;top:56px;height:1px;background:var(--ink)}
+.timeline .pt{position:absolute;top:50px;transform:translateX(-50%);text-align:center;width:120px}
+.timeline .pt i{display:block;width:12px;height:12px;margin:0 auto;background:var(--ink)}
+.timeline .pt.b i{background:var(--blue)}
+.timeline .pt .y{font-size:12px;margin-top:10px;font-weight:500}
+.timeline .pt .t{font-size:12px;color:var(--mute);margin-top:2px;line-height:1.3}
+.timeline .pt.up{top:0}
+.timeline .pt.up .y{margin:0 0 4px}.timeline .pt.up i{margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);margin-top:48px}
+.stats div{padding:20px 0 0;border-right:1px solid var(--line);padding-left:20px}
+.stats div:first-child{padding-left:0}.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:48px;font-weight:500;letter-spacing:-.03em}
+.stats span{font-size:13px;color:var(--mute)}
+section.block{padding:80px 0;border-top:1px solid var(--ink);margin-top:80px}
+section.block h2{font-size:40px;letter-spacing:-.03em;font-weight:500;margin:0 0 32px}
+.branches{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink)}
+.branch{padding:20px 20px 28px 0;border-right:1px solid var(--line);margin-right:20px;cursor:pointer}
+.branch:last-child{border-right:0}
+.branch .n{font-size:28px;font-weight:500;letter-spacing:-.02em}
+.branch .m{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.5}
+.branch:hover .n{color:var(--blue)}
+.finds{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.find{border-top:1px solid var(--ink);padding-top:14px}
+.find .y{font-size:13px;color:var(--blue);font-weight:500}
+.find .h{font-size:20px;font-weight:500;letter-spacing:-.01em;margin:6px 0;line-height:1.25}
+.find .q{font-size:14px;color:#333;line-height:1.5}
+/* індекс */
+.idx-head{padding:64px 0 24px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.idx-head h1{font-size:72px;letter-spacing:-.04em;font-weight:500;margin:0;line-height:1}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:13px;background:none;border:1px solid var(--ink);border-radius:20px;padding:6px 14px;cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--paper)}
+.search{font:inherit;font-size:14px;border:0;border-bottom:1px solid var(--ink);padding:8px 0;width:240px;outline:none}
+table.idx{width:100%;border-collapse:collapse;border-top:1px solid var(--ink);margin-bottom:96px}
+table.idx td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);font-size:15px;vertical-align:baseline}
+table.idx td.y{color:var(--blue);font-weight:500;width:92px;font-variant-numeric:tabular-nums}
+table.idx td.nm{font-weight:500}
+table.idx td.br,table.idx td.pl{color:var(--mute);font-size:13px}
+table.idx tr{cursor:pointer}
+table.idx tr:hover td{background:var(--soft)}
+table.idx td.g{width:70px;color:var(--mute);font-size:13px}
+/* картка */
+.person{display:grid;grid-template-columns:260px 1fr;gap:56px;padding:48px 0 96px}
+.side{position:sticky;top:80px;align-self:start;border-right:1px solid var(--ink);padding-right:24px;max-height:calc(100vh - 100px);overflow:auto}
+.side h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px;font-weight:500}
+.side .bl{margin-bottom:28px}
+.side a{display:block;font-size:14px;padding:5px 0;line-height:1.3}
+.side a.on{color:var(--blue);font-weight:500}
+.side a .g{color:var(--mute);font-size:12px;margin-left:6px}
+.pcard .crumb{font-size:13px;color:var(--mute)}
+.pcard h1{font-size:clamp(40px,6vw,76px);letter-spacing:-.04em;font-weight:500;line-height:.98;margin:14px 0 18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin:28px 0}
+.facts div{padding:16px 16px 16px 0;border-right:1px solid var(--line);margin-right:16px}
+.facts div:last-child{border:0}
+.facts span{display:block;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.facts b{display:block;font-size:20px;font-weight:500;margin-top:6px;line-height:1.25}
+.rel{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
+.rel h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 10px;font-weight:500}
+.rel a{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:12px 0;font-size:16px}
+.rel a:hover{color:var(--blue)}
+.note{font-size:17px;line-height:1.65;max-width:680px;margin-top:8px}
+.more{display:inline-block;margin-top:32px;border-bottom:1px solid var(--blue);color:var(--blue);font-size:15px}
+footer{border-top:1px solid var(--ink);padding:28px 0 48px;font-size:13px;color:var(--mute)}
+@media (max-width:860px){
+ .wrap{padding:0 16px}
+ header.top nav a{margin-left:14px}
+ .stats,.branches,.finds{grid-template-columns:1fr 1fr}
+ .person{grid-template-columns:1fr;gap:24px}
+ .side{position:static;border-right:0;border-bottom:1px solid var(--ink);max-height:none;padding:0 0 16px}
+ .facts{grid-template-columns:1fr}
+ .rel{grid-template-columns:1fr}
+ .timeline .pt .t{display:none}
+ table.idx td.pl,table.idx td.g{display:none}
+ .idx-head h1{font-size:48px}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <a href="#/" style="font-weight:500">Родовід Пачесних</a>
+ <nav><a href="#/" data-r="home">Головна</a><a href="#/index" data-r="index">Індекс</a><a href="index.html">Повна версія</a></nav>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap">Кожен факт підтверджено документом або позначено як версію. Живі люди — лише на ім'я. Дизайн: прототип, грудень 2026.</div></footer>
+
+<script>
+// Дані: прямі предки з дерева на головній сторінці (статус: doc — документ, ver — версія)
+const BR={p:'Пачесні',r:'Рублі',k:'Корої',d:'Дадули',s:'Стратієвські',sp:'Спінатії',ki:'Кирєви',po:'Попескули',f:'Сім\'я'};
+const P=[
+ {id:'me',n:'Ольга',y:'1987',pl:'Кишинів',b:'f',g:1,st:'doc',par:['anatolii','nadiia'],live:1},
+ {id:'volodymyr',n:'Володимир',y:'1985',b:'f',g:1,st:'doc',par:['anatolii','nadiia'],live:1},
+ {id:'anatolii',n:'Анатолій',y:'1959',pl:'Ясенове',b:'p',g:2,st:'doc',par:['oleksii','mariia'],sp:'nadiia',live:1},
+ {id:'nadiia',n:'Надія',y:'1961',pl:'Гвоздавка-2',b:'sp',g:2,st:'doc',par:['ivan','olha'],sp:'anatolii',live:1},
+ {id:'oleksii',n:'Олексій Терентійович Пачесний',y:'1938',d:'2018',pl:'Гвоздавка-2',b:'p',g:3,st:'doc',par:['terentii','vira'],sp:'mariia'},
+ {id:'mariia',n:'Марія Андріївна Стратієвська',y:'1937',d:'2017',b:'s',g:3,st:'doc',par:['andrii','motria'],sp:'oleksii'},
+ {id:'ivan',n:'Іван Федотович Спінатій',y:'1938',d:'2005',b:'sp',g:3,st:'doc',par:['fedot','kalyna'],sp:'olha'},
+ {id:'olha',n:'Ольга Тимофіївна Корой',y:'1941',d:'2017',b:'k',g:3,st:'doc',par:['tymofii','anastasiia'],sp:'ivan'},
+ {id:'terentii',n:'Терентій Іванович Пачесний',y:'1912',pl:'Гвоздавка',b:'p',g:4,st:'doc',par:['ivanp','liubov'],sp:'vira',note:'Двічі на війні: оточення 1941-го і фронт 1944-го, медаль «За відвагу». Повернувся.',a:'terentii'},
+ {id:'vira',n:'Віра Григорівна Пачесна',y:'?',b:'p',g:4,st:'doc',par:['hryhv'],sp:'terentii'},
+ {id:'andrii',n:'Андрій Григорович Стратієвський',y:'1915',d:'1991',b:'s',g:4,st:'doc',par:['hryhorii','dariia'],sp:'motria',note:'Фронтовик.'},
+ {id:'motria',n:'Мотря Никифорівна Попеску',y:'?',b:'po',g:4,st:'ver',sp:'andrii',a:'motria'},
+ {id:'fedot',n:'Федот Федорович Спінатій',y:'1890',b:'sp',g:4,st:'ver',par:['fedir_s'],sp:'kalyna',a:'fedot'},
+ {id:'kalyna',n:'Акулина («Калина») Устинівна',y:'1900',b:'ki',g:4,st:'ver',par:['ustyn'],sp:'fedot',a:'kalyna'},
+ {id:'tymofii',n:'Тимофій Йосипович Корой',y:'1910',d:'1945',pl:'Гвоздавка-2',b:'k',g:4,st:'doc',par:['yosyp','matrona'],sp:'anastasiia',note:'Червоноармієць штабу 78 гв. сд, загинув 25.02.1945, похований в Альбрехтсдорфі під Бреслау.'},
+ {id:'anastasiia',n:'Анастасія Сидорівна Дадул',y:'1907',d:'1991',b:'d',g:4,st:'doc',par:['sydir','vassa'],sp:'tymofii'},
+ {id:'ivanp',n:'Іван Матвійович Пачесний',y:'1888',pl:'Гвоздавка',b:'p',g:5,st:'doc',par:['matvii','mariiat'],sp:'liubov',a:'terentii'},
+ {id:'liubov',n:'Любов Луківна Рубля',y:'1882',pl:'Гвоздавка',b:'r',g:5,st:'doc',par:['luka','paraskeva'],sp:'ivanp'},
+ {id:'hryhv',n:'Григорій',y:'?',b:'p',g:5,st:'ver'},
+ {id:'hryhorii',n:'Григорій Павлович Стратієвський',y:'1887',b:'s',g:5,st:'doc',par:['pavlo','yevd'],sp:'dariia',a:'hryhorii'},
+ {id:'dariia',n:'Дарія Василівна Митрофанська',y:'бл. 1892',b:'s',g:5,st:'doc',sp:'hryhorii'},
+ {id:'fedir_s',n:'Федір Гаврилович Спінатій',y:'?',b:'sp',g:5,st:'doc',par:['havryil']},
+ {id:'ustyn',n:'Устин Корнилійович Кирєв',y:'бл. 1860',b:'ki',g:5,st:'ver',par:['kornilii']},
+ {id:'yosyp',n:'Йосип Сергійович Корой',y:'1879',b:'k',g:5,st:'doc',par:['serhii','olena_kl'],sp:'matrona',a:'yosyp'},
+ {id:'matrona',n:'Матрона Авксентіївна Дадул',y:'1882',b:'d',g:5,st:'doc',par:['avksentii','yevdokiia'],sp:'yosyp'},
+ {id:'sydir',n:'Ісидор Данилович Дадул',y:'1882',b:'d',g:5,st:'doc',par:['danylo','olena_d'],sp:'vassa',note:'Ефрейтор, поранений 1917. Репресований: справа в Одеському архіві.'},
+ {id:'vassa',n:'Васса Никифорівна Стратієвська',y:'1884',b:'s',g:5,st:'doc',par:['nykyfor','kseniia'],sp:'sydir'},
+ {id:'matvii',n:'Матвій Андрійович Пачесний',y:'бл. 1847',d:'1888',pl:'Гвоздавка',b:'p',g:6,st:'doc',par:['andriip','kseniia_ya'],sp:'mariiat',note:'Народження в книгах Гвоздавки 1847–1848 онлайн немає — лише запитом до архіву.'},
+ {id:'mariiat',n:'Марія Тимофіївна Білошкурова',y:'бл. 1853',pl:'Ясинове',b:'p',g:6,st:'doc',sp:'matvii'},
+ {id:'luka',n:'Лука Кондратович Рубля',y:'бл. 1830',d:'1908',b:'r',g:6,st:'doc',par:['kondrat','tetiana_doga'],sp:'paraskeva'},
+ {id:'paraskeva',n:'Параскева Авксентіївна',y:'?',b:'r',g:6,st:'doc',sp:'luka'},
+ {id:'pavlo',n:'Павло Кирилович Стратієвський',y:'?',b:'s',g:6,st:'doc',par:['kyrylo'],sp:'yevd'},
+ {id:'yevd',n:'Євдокія Зиновіївна',y:'?',b:'s',g:6,st:'doc',sp:'pavlo'},
+ {id:'havryil',n:'Гавриїл Андрійович Спінатій',y:'бл. 1807',d:'1887',b:'sp',g:6,st:'doc'},
+ {id:'kornilii',n:'Корнилій Ісаакович Кирєв',y:'бл. 1818',d:'1889',b:'ki',g:6,st:'doc',par:['isaak']},
+ {id:'serhii',n:'Сергій Панкратович Корой',y:'1836',pl:'Гвоздавка',b:'k',g:6,st:'doc',par:['pankratii','tetiana_k'],sp:'olena_kl',note:'Хрещений 1836 року: «у поселянина Панкратія Дмитрієва Короя и законной жены его Татіяни Іоаннової родился сын Сергій».'},
+ {id:'olena_kl',n:'Ірина (Олена) Климентіївна Гика',y:'бл. 1836',d:'1916',b:'k',g:6,st:'doc',par:['klymentii'],sp:'serhii'},
+ {id:'avksentii',n:'Авксентій Дадул',y:'бл. 1856',b:'d',g:6,st:'doc',sp:'yevdokiia'},
+ {id:'yevdokiia',n:'Євдокія Семенівна',y:'бл. 1862',b:'d',g:6,st:'doc',sp:'avksentii'},
+ {id:'danylo',n:'Данило Лазарович Дадул',y:'?',b:'d',g:6,st:'doc',par:['lazar','tetiana_l'],sp:'olena_d'},
+ {id:'olena_d',n:'Олена Феодосіївна',y:'?',b:'d',g:6,st:'doc',sp:'danylo'},
+ {id:'nykyfor',n:'Никифор Кирилович Стратієвський',y:'бл. 1844',d:'1896',b:'s',g:6,st:'doc',par:['kyrylo'],sp:'kseniia'},
+ {id:'kseniia',n:'Ксенія Луківна',y:'?',b:'s',g:6,st:'doc',sp:'nykyfor'},
+ {id:'andriip',n:'Андрій Кондратович Пачесний',y:'бл. 1808',pl:'Гвоздавка',b:'p',g:7,st:'doc',par:['kondrat_p'],sp:'kseniia_ya',note:'1846: «Андрей Кодратов Пачиснюк и законная жена его Ксения Яковлева». 1854: другий шлюб з удовою Марією Савівною Караушевою, поручитель — брат Йосип Кондратович.'},
+ {id:'kseniia_ya',n:'Ксенія Яківна',y:'?',d:'бл. 1853',b:'p',g:7,st:'ver',sp:'andriip'},
+ {id:'kondrat',n:'Кондрат Васильович Рубля',y:'1806',pl:'Великий Бобрик',b:'r',g:7,st:'doc',par:['vasyl_r'],sp:'tetiana_doga',note:'3 жовтня 1806: «родился младенец Кондрат от родителей законнобрачных казенного поселянина Василия Рубли и жены его Варвары».'},
+ {id:'tetiana_doga',n:'Тетяна Степанівна Дога',y:'бл. 1806',d:'1854',b:'r',g:7,st:'doc',par:['stefan_doga'],sp:'kondrat'},
+ {id:'kyrylo',n:'Кирило Якович Стратієвський (Болокан)',y:'?',b:'s',g:7,st:'ver'},
+ {id:'isaak',n:'Ісаак Кирєв',y:'бл. 1790-х',b:'ki',g:7,st:'doc'},
+ {id:'pankratii',n:'Панкратій Дмитрович Корой',y:'?',pl:'Гвоздавка',b:'k',g:7,st:'doc',par:['dmytro'],sp:'tetiana_k'},
+ {id:'tetiana_k',n:'Тетяна Іванівна',y:'бл. 1814',d:'1884',b:'k',g:7,st:'doc',sp:'pankratii'},
+ {id:'klymentii',n:'Климентій Олексійович Гика',y:'бл. 1785',d:'1849',b:'k',g:7,st:'ver'},
+ {id:'lazar',n:'Лазар Іванович Дадул',y:'бл. 1790-х',pl:'Гвоздавка',b:'d',g:7,st:'doc',par:['ivan_d'],sp:'tetiana_l',a:'lazar'},
+ {id:'tetiana_l',n:'Тетяна Матвіївна',y:'?',d:'1885',b:'d',g:7,st:'doc',sp:'lazar'},
+ {id:'kondrat_p',n:'Кондрат Пачесний',y:'?',pl:'Гвоздавка',b:'p',g:8,st:'ver',note:'У Гвоздавці з 1805 року, дружина Анна. Звідки прийшов — ймовірно, з Краснопілки на Поділлі.'},
+ {id:'vasyl_r',n:'Василь Рубля',y:'?',pl:'Великий Бобрик',b:'r',g:8,st:'doc',note:'Дружина Варвара. Син Кондрат охрещений 1806 року.'},
+ {id:'stefan_doga',n:'Стефан Дога',y:'?',b:'r',g:8,st:'ver'},
+ {id:'dmytro',n:'Дмитро Корой',y:'?',b:'k',g:8,st:'doc'},
+ {id:'ivan_d',n:'Іван Дадул',y:'?',b:'d',g:8,st:'ver',note:'Мати Лазаря — Пелагія, померла 1831 року у 85 років.'},
+ {id:'petro',n:'Петро Пачесний',y:'бл. 1752',d:'1794',pl:'Краснопілка',b:'p',g:9,st:'ver',note:'Найраніший Пачесний: Краснопілка біля Гранова. Сини Іван (1775) та Ігнатій (1781). Родина перейшла до Гвоздавки близько 1800 року. Зв\'язок із Кондратом ще не доведено.',a:'terentii'}
+];
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+const kids=id=>P.filter(p=>(p.par||[]).includes(id));
+const yr=p=>p.d?`${p.y}–${p.d}`:p.y;
+const sortKey=p=>{const m=(p.y||'').match(/\d{4}/);return m?+m[0]:9999};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function tag(st){return st==='doc'?'<span class="tag doc">документ</span>':'<span class="tag ver">версія</span>'}
+
+function home(){
+ const pts=[[1752,'Петро Пачесний, Краснопілка',1],[1800,'Пачесні в Гвоздавці',1],[1806,'Кондрат Рубля, Бобрик',0],[1836,'Сергій Корой',0],[1888,'Іван Матвійович',0],[1912,'Терентій',1],[1945,'Тимофій Корой загинув',0],[1987,'Ольга',1]];
+ const L=1740,R=2000;
+ const counts={};P.forEach(p=>counts[p.b]=(counts[p.b]||0)+1);
+ return `<div class="wrap">
+ <section class="hero">
+  <div class="eyebrow">Родовід · 1752–2026</div>
+  <h1>Від Краснопілки<br><span>до Гвоздавки.</span></h1>
+  <p class="lead">Десять поколінь роду Пачесних, Короїв, Рублів, Дадулів, Стратієвських і Спінатіїв. Кожна людина тут — з документом із метричної книги, ревізії чи архіву. Що не доведено, позначено як версію.</p>
+  <div class="timeline"><div class="axis"></div>
+   ${pts.map((p,i)=>`<div class="pt ${p[2]?'b':''} ${i%2?'up':''}" style="left:${((p[0]-L)/(R-L)*100).toFixed(1)}%">${i%2?`<div class="y">${p[0]}</div><div class="t">${p[1]}</div><i></i>`:`<i></i><div class="y">${p[0]}</div><div class="t">${p[1]}</div>`}</div>`).join('')}
+  </div>
+  <div class="stats">
+   <div><b>10</b><span>поколінь</span></div>
+   <div><b>${P.length}</b><span>прямих предків у дереві</span></div>
+   <div><b>${P.filter(p=>p.st==='doc').length}</b><span>підтверджено документом</span></div>
+   <div><b>1752</b><span>найраніший запис</span></div>
+  </div>
+ </section>
+ <section class="block">
+  <h2>Гілки роду</h2>
+  <div class="branches">
+   ${['p','k','r','d','s','sp','ki','po'].map(b=>{const oldest=P.filter(p=>p.b===b).sort((a,c)=>sortKey(a)-sortKey(c))[0];return `<a class="branch" href="#/index?b=${b}"><div class="n">${BR[b]}</div><div class="m">${counts[b]||0} людей · від ${oldest?esc(oldest.y):'?'}</div></a>`}).join('')}
+  </div>
+ </section>
+ <section class="block">
+  <h2>Останні знахідки</h2>
+  <div class="finds">
+   <a class="find" href="#/p/kondrat"><div class="y">1806 · Великий Бобрик</div><div class="h">Хрещення Кондрата Рублі</div><div class="q">Батьки — Василь Рубля і Варвара. Нове, 10-те коліно.</div></a>
+   <a class="find" href="#/p/andriip"><div class="y">1846 · Гвоздавка</div><div class="h">Дружина Андрія Кондратовича</div><div class="q">«…и законная жена его Ксения Яковлева» — імовірна мати Матвія.</div></a>
+   <a class="find" href="#/p/serhii"><div class="y">1836 · Гвоздавка</div><div class="h">Хрещення Сергія Короя</div><div class="q">Батько — Панкратій Дмитрович. Ім'я Дмитра тепер підтверджене.</div></a>
+  </div>
+ </section></div>`;
+}
+
+function index(q){
+ const b=new URLSearchParams(q||'').get('b')||'';
+ const rows=P.filter(p=>!b||p.b===b).sort((a,c)=>sortKey(a)-sortKey(c));
+ return `<div class="wrap">
+ <div class="idx-head"><div><div class="eyebrow">Індекс</div><h1>Усі люди</h1></div>
+  <div><div class="filters">${['',...Object.keys(BR).filter(k=>k!=='f')].map(k=>`<button class="${k===b?'on':''}" onclick="location.hash='#/index${k?'?b='+k:''}'">${k?BR[k]:'Усі'}</button>`).join('')}</div>
+  <input class="search" placeholder="Пошук за іменем" oninput="filt(this.value)" style="margin-top:14px"></div>
+ </div>
+ <table class="idx"><tbody id="rows">${rows.map(p=>`<tr data-s="${esc(p.n.toLowerCase())}" onclick="location.hash='#/p/${p.id}'"><td class="y">${esc(yr(p))}</td><td class="nm">${esc(p.n)}</td><td class="br">${BR[p.b]}</td><td class="pl">${esc(p.pl||'')}</td><td class="g">${p.g+1} кол.</td><td style="text-align:right">${tag(p.st)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+window.filt=v=>{v=v.toLowerCase();document.querySelectorAll('#rows tr').forEach(r=>r.style.display=r.dataset.s.includes(v)?'':'none')};
+
+function person(id){
+ const p=byId[id]; if(!p) return home();
+ const fam=P.filter(x=>x.b===p.b).sort((a,c)=>sortKey(a)-sortKey(c));
+ const par=(p.par||[]).map(i=>byId[i]).filter(Boolean);
+ const ch=kids(p.id);
+ const sp=p.sp&&byId[p.sp];
+ const link=x=>`<a href="#/p/${x.id}"><span>${esc(x.n)}</span><span style="color:var(--mute)">${esc(yr(x))}</span></a>`;
+ return `<div class="wrap"><div class="person">
+ <aside class="side">
+  <div class="bl"><h4>Гілки</h4>${Object.keys(BR).filter(k=>k!=='f').map(k=>`<a href="#/p/${(P.filter(x=>x.b===k).sort((a,c)=>sortKey(a)-sortKey(c))[0]||{}).id}" class="${k===p.b?'on':''}">${BR[k]}</a>`).join('')}</div>
+  <div class="bl"><h4>${BR[p.b]}</h4>${fam.map(x=>`<a href="#/p/${x.id}" class="${x.id===p.id?'on':''}">${esc(x.n.split(' ').slice(0,2).join(' '))}<span class="g">${esc(x.y)}</span></a>`).join('')}</div>
+ </aside>
+ <article class="pcard">
+  <div class="crumb">${BR[p.b]} · ${p.g+1}-те коліно</div>
+  <h1>${esc(p.n)}</h1>
+  ${tag(p.st)}
+  <div class="facts">
+   <div><span>Народження</span><b>${esc(p.y)}</b></div>
+   <div><span>Смерть</span><b>${p.live?'—':esc(p.d||'невідомо')}</b></div>
+   <div><span>Місце</span><b>${esc(p.pl||'—')}</b></div>
+  </div>
+  ${p.note?`<p class="note">${esc(p.note)}</p>`:''}
+  <div class="rel">
+   <div><h3>Батьки</h3>${par.length?par.map(link).join(''):'<p style="color:var(--mute);font-size:14px">Ще шукаємо</p>'}</div>
+   <div><h3>Чоловік / дружина</h3>${sp?link(sp):'<p style="color:var(--mute);font-size:14px">—</p>'}<h3 style="margin-top:24px">Діти в лінії</h3>${ch.length?ch.map(link).join(''):'<p style="color:var(--mute);font-size:14px">—</p>'}</div>
+  </div>
+  ${p.a?`<a class="more" href="index.html#${p.a}">Документи й скани на повній сторінці →</a>`:''}
+ </article></div></div>`;
+}
+
+function route(){
+ const h=location.hash.replace(/^#\/?/,'');
+ const [path,q]=h.split('?');
+ let html,r='home';
+ if(path.startsWith('p/')){html=person(path.slice(2));r='p'}
+ else if(path==='index'){html=index(q);r='index'}
+ else html=home();
+ $('#app').innerHTML=html;
+ document.querySelectorAll('header nav a').forEach(a=>a.classList.toggle('on',a.dataset.r===r));
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
