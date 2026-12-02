@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>–†–Њ–і–Њ–≤—Ц–і –Я–∞—З–µ—Б–љ–Є—Е</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--blue:#006FE5;--mute:#6b6b6b;--line:#e6e6e6}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:'Geist',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.top{display:flex;justify-content:space-between;align-items:center;height:56px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;border-bottom:1px solid var(--ink)}
+.top a{text-decoration:none}
+.hero{padding:72px 0 40px;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(44px,8vw,112px);line-height:.92;letter-spacing:-.045em;font-weight:500;margin:0}
+.hero h1 span{color:var(--blue)}
+.hero p{font-size:17px;line-height:1.6;margin:0;color:#222}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.stats div{padding:18px 16px 0 0;border-right:1px solid var(--line);margin-right:16px}
+.stats div:last-child{border:0}
+.stats b{display:block;font-size:52px;font-weight:500;letter-spacing:-.03em;line-height:1}
+.stats b.blue{color:var(--blue)}
+.stats span{display:block;font-size:13px;color:var(--mute);margin-top:6px}
+.legend{display:flex;gap:20px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--mute);margin:48px 0 12px}
+.legend i{display:inline-block;width:22px;height:12px;border:1.5px solid var(--ink);vertical-align:-2px;margin-right:6px}
+.legend i.v{border-style:dashed}
+.legend i.s{border-color:var(--blue);background:var(--blue)}
+.legend .tools{margin-left:auto;display:flex;gap:8px}
+.legend button{font:inherit;font-size:13px;background:none;border:1px solid var(--ink);border-radius:20px;padding:5px 14px;cursor:pointer}
+.treebox{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);overflow:auto;cursor:grab;height:72vh;min-height:520px;background:#fff;-webkit-overflow-scrolling:touch}
+.treebox.drag{cursor:grabbing}
+svg text{font-family:'Geist',system-ui,sans-serif}
+.card rect{fill:#fff;stroke:#000;stroke-width:1.2}
+.card.ver rect{stroke-dasharray:4 3}
+.card.live rect{fill:#f3f3f3;stroke:#f3f3f3}
+.card:hover rect{stroke:var(--blue)}
+.card.sel rect{fill:var(--blue);stroke:var(--blue)}
+.card.sel text{fill:#fff}
+.card .nm{font-size:13px;font-weight:500}
+.card .yr{font-size:11px;fill:var(--mute)}
+.edge{fill:none;stroke:#000;stroke-width:1}
+.edge.ver{stroke-dasharray:3 3;stroke:#999}
+.glabel{font-size:11px;fill:var(--mute);letter-spacing:.06em}
+.gline{stroke:var(--line)}
+.info{display:grid;grid-template-columns:1fr 2fr;gap:32px;padding:28px 0 64px;min-height:180px}
+.info .who{font-size:32px;font-weight:500;letter-spacing:-.02em;line-height:1.05}
+.info .meta{font-size:13px;color:var(--mute);margin-top:10px;line-height:1.6}
+.info .tag{display:inline-block;font-size:11px;padding:3px 10px;border-radius:20px;border:1px solid var(--ink);margin-top:10px}
+.info .tag.doc{background:#000;color:#fff}
+.info .tag.ver{border-style:dashed}
+.info p{font-size:16px;line-height:1.6;margin:0 0 12px}
+.info .rels{font-size:14px;color:#333;line-height:1.7}
+.info .rels a{color:var(--blue);text-decoration:none;cursor:pointer}
+.info .hint{color:var(--mute);font-size:15px}
+footer{border-top:1px solid var(--ink);padding:24px 0 40px;font-size:13px;color:var(--mute)}
+@media (max-width:860px){
+ .wrap{padding:0 16px}
+ .hero{grid-template-columns:1fr;gap:20px;padding:40px 0 28px}
+ .stats{grid-template-columns:1fr 1fr;row-gap:20px}
+ .stats b{font-size:40px}
+ .info{grid-template-columns:1fr;gap:12px}
+ .treebox{height:64vh}
+ .legend .tools{margin-left:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top"><span style="font-weight:500">–†–Њ–і–Њ–≤—Ц–і –Я–∞—З–µ—Б–љ–Є—Е</span><a href="index.html">–Я–Њ–≤–љ–∞ –≤–µ—А—Б—Ц—П –Ј –і–Њ–Ї—Г–Љ–µ–љ—В–∞–Љ–Є вЖТ</a></div>
+ <section class="hero">
+  <h1>–Т—Ц–і –Ъ—А–∞—Б–љ–Њ–њ—Ц–ї–Ї–Є<br><span>–і–Њ –У–≤–Њ–Ј–і–∞–≤–Ї–Є.</span></h1>
+  <p>–†—Ц–і –Я–∞—З–µ—Б–љ–Є—Е, –Ъ–Њ—А–Њ—Ч–≤, –†—Г–±–ї—Ц–≤, –Ф–∞–і—Г–ї—Ц–≤, –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–Є—Е —Ц –°–њ—Ц–љ–∞—В—Ц—Ч–≤ вАФ —Б–µ–ї—П–љ –Ј –У–≤–Њ–Ј–і–∞–≤–Ї–Є –є —Б—Г—Б—Ц–і–љ—Ц—Е —Б—Ц–ї –Я–Њ–і—Ц–ї—М—Б—М–Ї–Њ–≥–Њ —А–∞–є–Њ–љ—Г –Ю–і–µ—Й–Є–љ–Є. –Э–∞–є—А–∞–љ—Ц—И–Є–є –≤—Ц–і–Њ–Љ–Є–є –њ—А–µ–і–Њ–Ї –ґ–Є–≤ —Г –Ъ—А–∞—Б–љ–Њ–њ—Ц–ї–ї—Ц –љ–∞ –Я–Њ–і—Ц–ї–ї—Ц –±–ї–Є–Ј—М–Ї–Њ 1752 —А–Њ–Ї—Г; –±–ї–Є–Ј—М–Ї–Њ 1800 —А–Њ–Ї—Г —А–Њ–і–Є–љ–∞ –њ–µ—А–µ—Б–µ–ї–Є–ї–∞—Б—П –љ–∞ –њ—Ц–≤–і–µ–љ—М. –Ъ–Њ–ґ–љ—Г –ї—О–і–Є–љ—Г –≤ –і–µ—А–µ–≤—Ц –њ—Ц–і—В–≤–µ—А–і–ґ–µ–љ–Њ –Љ–µ—В—А–Є—З–љ–Њ—О –Ї–љ–Є–≥–Њ—О —З–Є –∞—А—Е—Ц–≤–љ–Є–Љ –і–Њ–Ї—Г–Љ–µ–љ—В–Њ–Љ, –∞ —Й–Њ –љ–µ –і–Њ–≤–µ–і–µ–љ–Њ вАФ –њ–Њ–Ј–љ–∞—З–µ–љ–Њ –њ—Г–љ–Ї—В–Є—А–Њ–Љ.</p>
+ </section>
+ <div class="stats" id="stats"></div>
+ <div class="legend">
+  <span><i></i>–њ—Ц–і—В–≤–µ—А–і–ґ–µ–љ–Њ –і–Њ–Ї—Г–Љ–µ–љ—В–Њ–Љ</span><span><i class="v"></i>–≤–µ—А—Б—Ц—П</span><span><i class="s"></i>–≤–Є–±—А–∞–љ–Њ</span>
+  <span class="tools"><button onclick="zoom(1.2)">+</button><button onclick="zoom(1/1.2)">вИТ</button><button onclick="fit()">–£—Б–µ –і–µ—А–µ–≤–Њ</button></span>
+ </div>
+</div>
+<div class="treebox" id="box"><svg id="tree" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div class="wrap"><section class="info" id="info"><div class="who">–Э–∞—В–Є—Б–љ–Є –љ–∞ –ї—О–і–Є–љ—Г</div><div class="hint">–Ґ—Г—В –Ј'—П–≤–Є—В—М—Б—П –Ї–Њ—А–Њ—В–Ї–∞ –і–Њ–≤—Ц–і–Ї–∞: –і–∞—В–Є, –Љ—Ц—Б—Ж–µ, –Ј–≤—Ц–і–Ї–Є –≤—Ц–і–Њ–Љ–Њ —Ц —Е—В–Њ –±–∞—В—М–Ї–Є. –Ф–µ—А–µ–≤–Њ –Љ–Њ–ґ–љ–∞ —В—П–≥–љ—Г—В–Є –Љ–Є—И–Ї–Њ—О —З–Є –њ–∞–ї—М—Ж–µ–Љ.</div></section></div>
+<footer><div class="wrap">–Ц–Є–≤—Ц –ї—О–і–Є вАФ –ї–Є—И–µ –љ–∞ —Ц–Љ'—П. –Ф–Њ–Ї—Г–Љ–µ–љ—В–Є, —Б–Ї–∞–љ–Є –є –њ–Њ–≤–љ–∞ —Ц—Б—В–Њ—А—Ц—П –њ–Њ—И—Г–Ї—Г вАФ —Г <a href="index.html">–њ–Њ–≤–љ—Ц–є –≤–µ—А—Б—Ц—Ч</a>.</div></footer>
+<script>
+const BR={p:'–Я–∞—З–µ—Б–љ—Ц',r:'–†—Г–±–ї—Ц',k:'–Ъ–Њ—А–Њ—Ч',d:'–Ф–∞–і—Г–ї–Є',s:'–°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї—Ц',sp:'–°–њ—Ц–љ–∞—В—Ц—Ч',ki:'–Ъ–Є—А—Ф–≤–Є',po:'–Я–Њ–њ–µ—Б–Ї—Г–ї–Є',f:'–°—Ц–Љ\'—П'};
+const P=[
+ {id:'me',n:'–Ю–ї—М–≥–∞',y:'1987',pl:'–Ъ–Є—И–Є–љ—Ц–≤',b:'f',g:1,st:'doc',par:['anatolii','nadiia'],live:1},
+ {id:'volodymyr',n:'–Т–Њ–ї–Њ–і–Є–Љ–Є—А',y:'1985',b:'f',g:1,st:'doc',par:['anatolii','nadiia'],live:1},
+ {id:'anatolii',n:'–Р–љ–∞—В–Њ–ї—Ц–є',y:'1959',pl:'–ѓ—Б–µ–љ–Њ–≤–µ',b:'p',g:2,st:'doc',par:['oleksii','mariia'],sp:'nadiia',live:1},
+ {id:'nadiia',n:'–Э–∞–і—Ц—П',y:'1961',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞-2',b:'sp',g:2,st:'doc',par:['ivan','olha'],sp:'anatolii',live:1},
+ {id:'oleksii',n:'–Ю–ї–µ–Ї—Б—Ц–є –Ґ–µ—А–µ–љ—В—Ц–є–Њ–≤–Є—З –Я–∞—З–µ—Б–љ–Є–є',y:'1938',d:'2018',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞-2',b:'p',g:3,st:'doc',par:['terentii','vira'],sp:'mariia'},
+ {id:'mariia',n:'–Ь–∞—А—Ц—П –Р–љ–і—А—Ц—Ч–≤–љ–∞ –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–∞',y:'1937',d:'2017',b:'s',g:3,st:'doc',par:['andrii','motria'],sp:'oleksii'},
+ {id:'ivan',n:'–Ж–≤–∞–љ –§–µ–і–Њ—В–Њ–≤–Є—З –°–њ—Ц–љ–∞—В—Ц–є',y:'1938',d:'2005',b:'sp',g:3,st:'doc',par:['fedot','kalyna'],sp:'olha'},
+ {id:'olha',n:'–Ю–ї—М–≥–∞ –Ґ–Є–Љ–Њ—Д—Ц—Ч–≤–љ–∞ –Ъ–Њ—А–Њ–є',y:'1941',d:'2017',b:'k',g:3,st:'doc',par:['tymofii','anastasiia'],sp:'ivan'},
+ {id:'terentii',n:'–Ґ–µ—А–µ–љ—В—Ц–є –Ж–≤–∞–љ–Њ–≤–Є—З –Я–∞—З–µ—Б–љ–Є–є',y:'1912',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'p',g:4,st:'doc',par:['ivanp','liubov'],sp:'vira',note:'–Ф–≤—Ц—З—Ц –љ–∞ –≤—Ц–є–љ—Ц: –Њ—В–Њ—З–µ–љ–љ—П 1941-–≥–Њ —Ц —Д—А–Њ–љ—В 1944-–≥–Њ, –Љ–µ–і–∞–ї—М ¬Ђ–Ч–∞ –≤—Ц–і–≤–∞–≥—Г¬ї. –Я–Њ–≤–µ—А–љ—Г–≤—Б—П.',a:'terentii'},
+ {id:'vira',n:'–Т—Ц—А–∞ –У—А–Є–≥–Њ—А—Ц–≤–љ–∞ –Я–∞—З–µ—Б–љ–∞',y:'?',b:'p',g:4,st:'doc',par:['hryhv'],sp:'terentii'},
+ {id:'andrii',n:'–Р–љ–і—А—Ц–є –У—А–Є–≥–Њ—А–Њ–≤–Є—З –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–Є–є',y:'1915',d:'1991',b:'s',g:4,st:'doc',par:['hryhorii','dariia'],sp:'motria',note:'–§—А–Њ–љ—В–Њ–≤–Є–Ї.'},
+ {id:'motria',n:'–Ь–Њ—В—А—П –Э–Є–Ї–Є—Д–Њ—А—Ц–≤–љ–∞ –Я–Њ–њ–µ—Б–Ї—Г',y:'?',b:'po',g:4,st:'ver',sp:'andrii',a:'motria'},
+ {id:'fedot',n:'–§–µ–і–Њ—В –§–µ–і–Њ—А–Њ–≤–Є—З –°–њ—Ц–љ–∞—В—Ц–є',y:'1890',b:'sp',g:4,st:'ver',par:['fedir_s'],sp:'kalyna',a:'fedot'},
+ {id:'kalyna',n:'–Р–Ї—Г–ї–Є–љ–∞ (¬Ђ–Ъ–∞–ї–Є–љ–∞¬ї) –£—Б—В–Є–љ—Ц–≤–љ–∞',y:'1900',b:'ki',g:4,st:'ver',par:['ustyn'],sp:'fedot',a:'kalyna'},
+ {id:'tymofii',n:'–Ґ–Є–Љ–Њ—Д—Ц–є –Щ–Њ—Б–Є–њ–Њ–≤–Є—З –Ъ–Њ—А–Њ–є',y:'1910',d:'1945',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞-2',b:'k',g:4,st:'doc',par:['yosyp','matrona'],sp:'anastasiia',note:'–І–µ—А–≤–Њ–љ–Њ–∞—А–Љ—Ц—Ф—Ж—М —И—В–∞–±—Г 78 –≥–≤. —Б–і, –Ј–∞–≥–Є–љ—Г–≤ 25.02.1945, –њ–Њ—Е–Њ–≤–∞–љ–Є–є –≤ –Р–ї—М–±—А–µ—Е—В—Б–і–Њ—А—Д—Ц –њ—Ц–і –С—А–µ—Б–ї–∞—Г.'},
+ {id:'anastasiia',n:'–Р–љ–∞—Б—В–∞—Б—Ц—П –°–Є–і–Њ—А—Ц–≤–љ–∞ –Ф–∞–і—Г–ї',y:'1907',d:'1991',b:'d',g:4,st:'doc',par:['sydir','vassa'],sp:'tymofii'},
+ {id:'ivanp',n:'–Ж–≤–∞–љ –Ь–∞—В–≤—Ц–є–Њ–≤–Є—З –Я–∞—З–µ—Б–љ–Є–є',y:'1888',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'p',g:5,st:'doc',par:['matvii','mariiat'],sp:'liubov',a:'terentii'},
+ {id:'liubov',n:'–Ы—О–±–Њ–≤ –Ы—Г–Ї—Ц–≤–љ–∞ –†—Г–±–ї—П',y:'1882',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'r',g:5,st:'doc',par:['luka','paraskeva'],sp:'ivanp'},
+ {id:'hryhv',n:'–У—А–Є–≥–Њ—А—Ц–є',y:'?',b:'p',g:5,st:'ver'},
+ {id:'hryhorii',n:'–У—А–Є–≥–Њ—А—Ц–є –Я–∞–≤–ї–Њ–≤–Є—З –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–Є–є',y:'1887',b:'s',g:5,st:'doc',par:['pavlo','yevd'],sp:'dariia',a:'hryhorii'},
+ {id:'dariia',n:'–Ф–∞—А—Ц—П –Т–∞—Б–Є–ї—Ц–≤–љ–∞ –Ь–Є—В—А–Њ—Д–∞–љ—Б—М–Ї–∞',y:'–±–ї. 1892',b:'s',g:5,st:'doc',sp:'hryhorii'},
+ {id:'fedir_s',n:'–§–µ–і—Ц—А –У–∞–≤—А–Є–ї–Њ–≤–Є—З –°–њ—Ц–љ–∞—В—Ц–є',y:'?',b:'sp',g:5,st:'doc',par:['havryil']},
+ {id:'ustyn',n:'–£—Б—В–Є–љ –Ъ–Њ—А–љ–Є–ї—Ц–є–Њ–≤–Є—З –Ъ–Є—А—Ф–≤',y:'–±–ї. 1860',b:'ki',g:5,st:'ver',par:['kornilii']},
+ {id:'yosyp',n:'–Щ–Њ—Б–Є–њ –°–µ—А–≥—Ц–є–Њ–≤–Є—З –Ъ–Њ—А–Њ–є',y:'1879',b:'k',g:5,st:'doc',par:['serhii','olena_kl'],sp:'matrona',a:'yosyp'},
+ {id:'matrona',n:'–Ь–∞—В—А–Њ–љ–∞ –Р–≤–Ї—Б–µ–љ—В—Ц—Ч–≤–љ–∞ –Ф–∞–і—Г–ї',y:'1882',b:'d',g:5,st:'doc',par:['avksentii','yevdokiia'],sp:'yosyp'},
+ {id:'sydir',n:'–Ж—Б–Є–і–Њ—А –Ф–∞–љ–Є–ї–Њ–≤–Є—З –Ф–∞–і—Г–ї',y:'1882',b:'d',g:5,st:'doc',par:['danylo','olena_d'],sp:'vassa',note:'–Х—Д—А–µ–є—В–Њ—А, –њ–Њ—А–∞–љ–µ–љ–Є–є 1917. –†–µ–њ—А–µ—Б–Њ–≤–∞–љ–Є–є: —Б–њ—А–∞–≤–∞ –≤ –Ю–і–µ—Б—М–Ї–Њ–Љ—Г –∞—А—Е—Ц–≤—Ц.'},
+ {id:'vassa',n:'–Т–∞—Б—Б–∞ –Э–Є–Ї–Є—Д–Њ—А—Ц–≤–љ–∞ –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–∞',y:'1884',b:'s',g:5,st:'doc',par:['nykyfor','kseniia'],sp:'sydir'},
+ {id:'matvii',n:'–Ь–∞—В–≤—Ц–є –Р–љ–і—А—Ц–є–Њ–≤–Є—З –Я–∞—З–µ—Б–љ–Є–є',y:'–±–ї. 1847',d:'1888',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'p',g:6,st:'doc',par:['andriip','kseniia_ya'],sp:'mariiat',note:'–Э–∞—А–Њ–і–ґ–µ–љ–љ—П –≤ –Ї–љ–Є–≥–∞—Е –У–≤–Њ–Ј–і–∞–≤–Ї–Є 1847вАУ1848 –Њ–љ–ї–∞–є–љ –љ–µ–Љ–∞—Ф вАФ –ї–Є—И–µ –Ј–∞–њ–Є—В–Њ–Љ –і–Њ –∞—А—Е—Ц–≤—Г.'},
+ {id:'mariiat',n:'–Ь–∞—А—Ц—П –Ґ–Є–Љ–Њ—Д—Ц—Ч–≤–љ–∞ –С—Ц–ї–Њ—И–Ї—Г—А–Њ–≤–∞',y:'–±–ї. 1853',pl:'–ѓ—Б–Є–љ–Њ–≤–µ',b:'p',g:6,st:'doc',sp:'matvii'},
+ {id:'luka',n:'–Ы—Г–Ї–∞ –Ъ–Њ–љ–і—А–∞—В–Њ–≤–Є—З –†—Г–±–ї—П',y:'–±–ї. 1830',d:'1908',b:'r',g:6,st:'doc',par:['kondrat','tetiana_doga'],sp:'paraskeva'},
+ {id:'paraskeva',n:'–Я–∞—А–∞—Б–Ї–µ–≤–∞ –Р–≤–Ї—Б–µ–љ—В—Ц—Ч–≤–љ–∞',y:'?',b:'r',g:6,st:'doc',sp:'luka'},
+ {id:'pavlo',n:'–Я–∞–≤–ї–Њ –Ъ–Є—А–Є–ї–Њ–≤–Є—З –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–Є–є',y:'?',b:'s',g:6,st:'doc',par:['kyrylo'],sp:'yevd'},
+ {id:'yevd',n:'–Д–≤–і–Њ–Ї—Ц—П –Ч–Є–љ–Њ–≤—Ц—Ч–≤–љ–∞',y:'?',b:'s',g:6,st:'doc',sp:'pavlo'},
+ {id:'havryil',n:'–У–∞–≤—А–Є—Ч–ї –Р–љ–і—А—Ц–є–Њ–≤–Є—З –°–њ—Ц–љ–∞—В—Ц–є',y:'–±–ї. 1807',d:'1887',b:'sp',g:6,st:'doc'},
+ {id:'kornilii',n:'–Ъ–Њ—А–љ–Є–ї—Ц–є –Ж—Б–∞–∞–Ї–Њ–≤–Є—З –Ъ–Є—А—Ф–≤',y:'–±–ї. 1818',d:'1889',b:'ki',g:6,st:'doc',par:['isaak']},
+ {id:'serhii',n:'–°–µ—А–≥—Ц–є –Я–∞–љ–Ї—А–∞—В–Њ–≤–Є—З –Ъ–Њ—А–Њ–є',y:'1836',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'k',g:6,st:'doc',par:['pankratii','tetiana_k'],sp:'olena_kl',note:'–•—А–µ—Й–µ–љ–Є–є 1836 —А–Њ–Ї—Г: ¬Ђ—Г –њ–Њ—Б–µ–ї—П–љ–Є–љ–∞ –Я–∞–љ–Ї—А–∞—В—Ц—П –Ф–Љ–Є—В—А—Ц—Ф–≤–∞ –Ъ–Њ—А–Њ—П –Є –Ј–∞–Ї–Њ–љ–љ–Њ–є –ґ–µ–љ—Л –µ–≥–Њ –Ґ–∞—В—Ц—П–љ–Є –Ж–Њ–∞–љ–љ–Њ–≤–Њ—Ч —А–Њ–і–Є–ї—Б—П —Б—Л–љ –°–µ—А–≥—Ц–є¬ї.'},
+ {id:'olena_kl',n:'–Ж—А–Є–љ–∞ (–Ю–ї–µ–љ–∞) –Ъ–ї–Є–Љ–µ–љ—В—Ц—Ч–≤–љ–∞ –У–Є–Ї–∞',y:'–±–ї. 1836',d:'1916',b:'k',g:6,st:'doc',par:['klymentii'],sp:'serhii'},
+ {id:'avksentii',n:'–Р–≤–Ї—Б–µ–љ—В—Ц–є –Ф–∞–і—Г–ї',y:'–±–ї. 1856',b:'d',g:6,st:'doc',sp:'yevdokiia'},
+ {id:'yevdokiia',n:'–Д–≤–і–Њ–Ї—Ц—П –°–µ–Љ–µ–љ—Ц–≤–љ–∞',y:'–±–ї. 1862',b:'d',g:6,st:'doc',sp:'avksentii'},
+ {id:'danylo',n:'–Ф–∞–љ–Є–ї–Њ –Ы–∞–Ј–∞—А–Њ–≤–Є—З –Ф–∞–і—Г–ї',y:'?',b:'d',g:6,st:'doc',par:['lazar','tetiana_l'],sp:'olena_d'},
+ {id:'olena_d',n:'–Ю–ї–µ–љ–∞ –§–µ–Њ–і–Њ—Б—Ц—Ч–≤–љ–∞',y:'?',b:'d',g:6,st:'doc',sp:'danylo'},
+ {id:'nykyfor',n:'–Э–Є–Ї–Є—Д–Њ—А –Ъ–Є—А–Є–ї–Њ–≤–Є—З –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–Є–є',y:'–±–ї. 1844',d:'1896',b:'s',g:6,st:'doc',par:['kyrylo'],sp:'kseniia'},
+ {id:'kseniia',n:'–Ъ—Б–µ–љ—Ц—П –Ы—Г–Ї—Ц–≤–љ–∞',y:'?',b:'s',g:6,st:'doc',sp:'nykyfor'},
+ {id:'andriip',n:'–Р–љ–і—А—Ц–є –Ъ–Њ–љ–і—А–∞—В–Њ–≤–Є—З –Я–∞—З–µ—Б–љ–Є–є',y:'–±–ї. 1808',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'p',g:7,st:'doc',par:['kondrat_p'],sp:'kseniia_ya',note:'1846: ¬Ђ–Р–љ–і—А–µ–є –Ъ–Њ–і—А–∞—В–Њ–≤ –Я–∞—З–Є—Б–љ—О–Ї –Є –Ј–∞–Ї–Њ–љ–љ–∞—П –ґ–µ–љ–∞ –µ–≥–Њ –Ъ—Б–µ–љ–Є—П –ѓ–Ї–Њ–≤–ї–µ–≤–∞¬ї. 1854: –і—А—Г–≥–Є–є —И–ї—О–± –Ј —Г–і–Њ–≤–Њ—О –Ь–∞—А—Ц—Ф—О –°–∞–≤—Ц–≤–љ–Њ—О –Ъ–∞—А–∞—Г—И–µ–≤–Њ—О, –њ–Њ—А—Г—З–Є—В–µ–ї—М вАФ –±—А–∞—В –Щ–Њ—Б–Є–њ –Ъ–Њ–љ–і—А–∞—В–Њ–≤–Є—З.'},
+ {id:'kseniia_ya',n:'–Ъ—Б–µ–љ—Ц—П –ѓ–Ї—Ц–≤–љ–∞',y:'?',d:'–±–ї. 1853',b:'p',g:7,st:'ver',sp:'andriip'},
+ {id:'kondrat',n:'–Ъ–Њ–љ–і—А–∞—В –Т–∞—Б–Є–ї—М–Њ–≤–Є—З –†—Г–±–ї—П',y:'1806',pl:'–Т–µ–ї–Є–Ї–Є–є –С–Њ–±—А–Є–Ї',b:'r',g:7,st:'doc',par:['vasyl_r'],sp:'tetiana_doga',note:'3 –ґ–Њ–≤—В–љ—П 1806: ¬Ђ—А–Њ–і–Є–ї—Б—П –Љ–ї–∞–і–µ–љ–µ—Ж –Ъ–Њ–љ–і—А–∞—В –Њ—В —А–Њ–і–Є—В–µ–ї–µ–є –Ј–∞–Ї–Њ–љ–љ–Њ–±—А–∞—З–љ—Л—Е –Ї–∞–Ј–µ–љ–љ–Њ–≥–Њ –њ–Њ—Б–µ–ї—П–љ–Є–љ–∞ –Т–∞—Б–Є–ї–Є—П –†—Г–±–ї–Є –Є –ґ–µ–љ—Л –µ–≥–Њ –Т–∞—А–≤–∞—А—Л¬ї.'},
+ {id:'tetiana_doga',n:'–Ґ–µ—В—П–љ–∞ –°—В–µ–њ–∞–љ—Ц–≤–љ–∞ –Ф–Њ–≥–∞',y:'–±–ї. 1806',d:'1854',b:'r',g:7,st:'doc',par:['stefan_doga'],sp:'kondrat'},
+ {id:'kyrylo',n:'–Ъ–Є—А–Є–ї–Њ –ѓ–Ї–Њ–≤–Є—З –°—В—А–∞—В—Ц—Ф–≤—Б—М–Ї–Є–є (–С–Њ–ї–Њ–Ї–∞–љ)',y:'?',b:'s',g:7,st:'ver'},
+ {id:'isaak',n:'–Ж—Б–∞–∞–Ї –Ъ–Є—А—Ф–≤',y:'–±–ї. 1790-—Е',b:'ki',g:7,st:'doc'},
+ {id:'pankratii',n:'–Я–∞–љ–Ї—А–∞—В—Ц–є –Ф–Љ–Є—В—А–Њ–≤–Є—З –Ъ–Њ—А–Њ–є',y:'?',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'k',g:7,st:'doc',par:['dmytro'],sp:'tetiana_k'},
+ {id:'tetiana_k',n:'–Ґ–µ—В—П–љ–∞ –Ж–≤–∞–љ—Ц–≤–љ–∞',y:'–±–ї. 1814',d:'1884',b:'k',g:7,st:'doc',sp:'pankratii'},
+ {id:'klymentii',n:'–Ъ–ї–Є–Љ–µ–љ—В—Ц–є –Ю–ї–µ–Ї—Б—Ц–є–Њ–≤–Є—З –У–Є–Ї–∞',y:'–±–ї. 1785',d:'1849',b:'k',g:7,st:'ver'},
+ {id:'lazar',n:'–Ы–∞–Ј–∞—А –Ж–≤–∞–љ–Њ–≤–Є—З –Ф–∞–і—Г–ї',y:'–±–ї. 1790-—Е',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'d',g:7,st:'doc',par:['ivan_d'],sp:'tetiana_l',a:'lazar'},
+ {id:'tetiana_l',n:'–Ґ–µ—В—П–љ–∞ –Ь–∞—В–≤—Ц—Ч–≤–љ–∞',y:'?',d:'1885',b:'d',g:7,st:'doc',sp:'lazar'},
+ {id:'kondrat_p',n:'–Ъ–Њ–љ–і—А–∞—В –Я–∞—З–µ—Б–љ–Є–є',y:'?',pl:'–У–≤–Њ–Ј–і–∞–≤–Ї–∞',b:'p',g:8,st:'ver',note:'–£ –У–≤–Њ–Ј–і–∞–≤—Ж—Ц –Ј 1805 —А–Њ–Ї—Г, –і—А—Г–ґ–Є–љ–∞ –Р–љ–љ–∞. –Ч–≤—Ц–і–Ї–Є –њ—А–Є–є—И–Њ–≤ вАФ –є–Љ–Њ–≤—Ц—А–љ–Њ, –Ј –Ъ—А–∞—Б–љ–Њ–њ—Ц–ї–Ї–Є –љ–∞ –Я–Њ–і—Ц–ї–ї—Ц.'},
+ {id:'vasyl_r',n:'–Т–∞—Б–Є–ї—М –†—Г–±–ї—П',y:'?',pl:'–Т–µ–ї–Є–Ї–Є–є –С–Њ–±—А–Є–Ї',b:'r',g:8,st:'doc',note:'–Ф—А—Г–ґ–Є–љ–∞ –Т–∞—А–≤–∞—А–∞. –°–Є–љ –Ъ–Њ–љ–і—А–∞—В –Њ—Е—А–µ—Й–µ–љ–Є–є 1806 —А–Њ–Ї—Г.'},
+ {id:'stefan_doga',n:'–°—В–µ—Д–∞–љ –Ф–Њ–≥–∞',y:'?',b:'r',g:8,st:'ver'},
+ {id:'dmytro',n:'–Ф–Љ–Є—В—А–Њ –Ъ–Њ—А–Њ–є',y:'?',b:'k',g:8,st:'doc'},
+ {id:'ivan_d',n:'–Ж–≤–∞–љ –Ф–∞–і—Г–ї',y:'?',b:'d',g:8,st:'ver',note:'–Ь–∞—В–Є –Ы–∞–Ј–∞—А—П вАФ –Я–µ–ї–∞–≥—Ц—П, –њ–Њ–Љ–µ—А–ї–∞ 1831 —А–Њ–Ї—Г —Г 85 —А–Њ–Ї—Ц–≤.'},
+ {id:'petro',n:'–Я–µ—В—А–Њ –Я–∞—З–µ—Б–љ–Є–є',y:'–±–ї. 1752',d:'1794',pl:'–Ъ—А–∞—Б–љ–Њ–њ—Ц–ї–Ї–∞',b:'p',g:9,st:'ver',note:'–Э–∞–є—А–∞–љ—Ц—И–Є–є –Я–∞—З–µ—Б–љ–Є–є: –Ъ—А–∞—Б–љ–Њ–њ—Ц–ї–Ї–∞ –±—Ц–ї—П –У—А–∞–љ–Њ–≤–∞. –°–Є–љ–Є –Ж–≤–∞–љ (1775) —В–∞ –Ж–≥–љ–∞—В—Ц–є (1781). –†–Њ–і–Є–љ–∞ –њ–µ—А–µ–є—И–ї–∞ –і–Њ –У–≤–Њ–Ј–і–∞–≤–Ї–Є –±–ї–Є–Ј—М–Ї–Њ 1800 —А–Њ–Ї—Г. –Ч–≤\'—П–Ј–Њ–Ї —Ц–Ј –Ъ–Њ–љ–і—А–∞—В–Њ–Љ —Й–µ –љ–µ –і–Њ–≤–µ–і–µ–љ–Њ.',a:'terentii'}
+];
+
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+// –Я–µ—В—А–Њ вАФ –Љ–Њ–ґ–ї–Є–≤–Є–є –њ—А–µ–і–Њ–Ї –Ъ–Њ–љ–і—А–∞—В–∞ –Я–∞—З–µ—Б–љ–Њ–≥–Њ (–љ–µ –і–Њ–≤–µ–і–µ–љ–Њ)
+byId.kondrat_p.par=['petro'];byId.kondrat_p.parVer=1;
+const W=150,H=50,GX=18,GY=110;
+// —А–Њ–Ј–Ї–ї–∞–і–Ї–∞ –і–µ—А–µ–≤–∞ –њ—А–µ–і–Ї—Ц–≤: –ї–Є—Б—В–Ї–Є –њ–Њ—Б–њ—Ц–ї—М, –≤–љ—Г—В—А—Ц—И–љ—Ц вАФ –њ–Њ—Б–µ—А–µ–і–Є–љ—Ц –љ–∞–і... (—В—Г—В: –њ—Ц–і) –±–∞—В—М–Ї–∞–Љ–Є
+let leaf=0;const pos={};
+function lay(id,depth){const p=byId[id];const ps=(p.par||[]).filter(x=>byId[x]&&!pos[x]);
+ if(!ps.length){pos[id]={x:leaf++*(W+GX),g:p.g};return pos[id].x}
+ const xs=ps.map(x=>lay(x,depth+1));pos[id]={x:(Math.min(...xs)+Math.max(...xs))/2,g:p.g};return pos[id].x}
+lay('anatolii');lay('nadiia');
+pos.me={x:(pos.anatolii.x+pos.nadiia.x)/2-(W+GX)/2,g:1};pos.volodymyr={x:pos.me.x+W+GX,g:1};
+const maxG=Math.max(...P.map(p=>p.g));
+const Y=g=>(maxG-g)*GY+40;
+const minX=Math.min(...Object.values(pos).map(p=>p.x));Object.values(pos).forEach(p=>p.x-=minX-70);
+const totalW=Math.max(...Object.values(pos).map(p=>p.x))+W+40,totalH=Y(1)+H+40;
+const svg=document.getElementById('tree');let sc=1;
+function draw(){
+ let o='';
+ for(let g=1;g<=maxG;g++){o+=`<line class="gline" x1="0" x2="${totalW}" y1="${Y(g)+H/2}" y2="${Y(g)+H/2}"/><text class="glabel" x="8" y="${Y(g)+H/2-6}">${g} –Ї–Њ–ї—Ц–љ–Њ</text>`}
+ P.forEach(p=>{if(!pos[p.id])return;(p.par||[]).forEach(q=>{if(!pos[q])return;const a=pos[q],b=pos[p.id];
+  const x1=a.x+W/2,y1=Y(a.g)+H,x2=b.x+W/2,y2=Y(b.g),my=(y1+y2)/2;
+  const ver=p.st==='ver'||byId[q].st==='ver'||p.parVer;
+  o+=`<path class="edge ${ver?'ver':''}" d="M${x1},${y1} V${my} H${x2} V${y2}"/>`})});
+ P.forEach(p=>{const q=pos[p.id];if(!q)return;const y=Y(q.g);
+  const nm=p.live?p.n:p.n.split(' ').slice(0,2).join(' ');const sur=p.live?'':p.n.split(' ').slice(2).join(' ');
+  o+=`<g class="card ${p.st==='ver'?'ver':''} ${p.live?'live':''}" data-id="${p.id}" transform="translate(${q.x},${y})" style="cursor:pointer"><rect width="${W}" height="${H}" rx="2"/>
+  <text class="nm" x="10" y="${sur?20:22}">${esc(trim(nm,19))}</text>${sur?`<text class="yr" x="10" y="34">${esc(trim(sur,22))}</text>`:''}<text class="yr" x="10" y="${sur?46:38}">${esc(yr(p))}</text></g>`});
+ svg.setAttribute('width',totalW*sc);svg.setAttribute('height',totalH*sc);svg.setAttribute('viewBox',`0 0 ${totalW} ${totalH}`);svg.innerHTML=o;
+ svg.querySelectorAll('.card').forEach(c=>c.addEventListener('click',e=>{e.stopPropagation();if(!moved)select(c.dataset.id)}));
+}
+const trim=(s,n)=>s.length>n?s.slice(0,n-1)+'вА¶':s;
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const yr=p=>p.d?`${p.y}вАУ${p.d}`:p.y;
+function select(id){const p=byId[id];
+ svg.querySelectorAll('.card').forEach(c=>c.classList.toggle('sel',c.dataset.id===id));
+ const par=(p.par||[]).map(x=>byId[x]).filter(Boolean),kids=P.filter(x=>(x.par||[]).includes(id)),sp=p.sp&&byId[p.sp];
+ const L=x=>`<a onclick="go('${x.id}')">${esc(x.n)}</a>`;
+ document.getElementById('info').innerHTML=`<div><div class="who">${esc(p.n)}</div><div class="meta">${BR[p.b]} ¬Ј ${p.g}-—В–µ –Ї–Њ–ї—Ц–љ–Њ<br>${p.live?'':`${esc(p.y)}${p.d?' вАФ '+esc(p.d):''}`}${p.pl?' ¬Ј '+esc(p.pl):''}</div><span class="tag ${p.st}">${p.st==='doc'?'–і–Њ–Ї—Г–Љ–µ–љ—В':'–≤–µ—А—Б—Ц—П'}</span></div>
+ <div>${p.note?`<p>${esc(p.note)}</p>`:''}<div class="rels">${par.length?`–С–∞—В—М–Ї–Є: ${par.map(L).join(', ')}<br>`:''}${sp?`–І–Њ–ї–Њ–≤—Ц–Ї / –і—А—Г–ґ–Є–љ–∞: ${L(sp)}<br>`:''}${kids.length?`–Ф—Ц—В–Є –≤ –ї—Ц–љ—Ц—Ч: ${kids.map(L).join(', ')}`:''}${id==='kondrat_p'?'<br>–Ь–Њ–ґ–ї–Є–≤–Є–є –±–∞—В—М–Ї–Њ вАФ –Я–µ—В—А–Њ –Я–∞—З–µ—Б–љ–Є–є –Ј –Ъ—А–∞—Б–љ–Њ–њ—Ц–ї–Ї–Є (–љ–µ –і–Њ–≤–µ–і–µ–љ–Њ).':''}</div>${p.a?`<p style="margin-top:14px"><a href="index.html#${p.a}" style="color:var(--blue)">–Ф–Њ–Ї—Г–Љ–µ–љ—В–Є –є —Б–Ї–∞–љ–Є вЖТ</a></p>`:''}</div>`;}
+window.go=id=>{select(id);center(id)};
+const box=document.getElementById('box');
+function center(id){const q=pos[id];box.scrollTo({left:(q.x+W/2)*sc-box.clientWidth/2,top:(Y(q.g)+H/2)*sc-box.clientHeight/2,behavior:'smooth'})}
+window.zoom=f=>{const cx=(box.scrollLeft+box.clientWidth/2)/sc,cy=(box.scrollTop+box.clientHeight/2)/sc;sc=Math.max(.3,Math.min(2,sc*f));draw();box.scrollLeft=cx*sc-box.clientWidth/2;box.scrollTop=cy*sc-box.clientHeight/2};
+window.fit=()=>{sc=Math.max(.3,Math.min(1,box.clientWidth/totalW,box.clientHeight/totalH));draw();box.scrollLeft=0;box.scrollTop=0};
+let moved=false,sx,sy,sl,st,down=false;
+box.addEventListener('mousedown',e=>{down=true;moved=false;sx=e.clientX;sy=e.clientY;sl=box.scrollLeft;st=box.scrollTop;box.classList.add('drag')});
+addEventListener('mousemove',e=>{if(!down)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(Math.abs(dx)+Math.abs(dy)>4)moved=true;box.scrollLeft=sl-dx;box.scrollTop=st-dy});
+addEventListener('mouseup',()=>{down=false;box.classList.remove('drag');setTimeout(()=>moved=false,0)});
+const docs=P.filter(p=>p.st==='doc').length;
+document.getElementById('stats').innerHTML=`<div><b class="blue">${maxG}</b><span>–њ–Њ–Ї–Њ–ї—Ц–љ—М –≤—Ц–і –Ю–ї—М–≥–Є –і–Њ –љ–∞–є–і–∞–≤–љ—Ц—И–Њ–≥–Њ –њ—А–µ–і–Ї–∞</span></div><div><b>${P.length}</b><span>–ї—О–і–µ–є —Г –і–µ—А–µ–≤—Ц</span></div><div><b>${docs}</b><span>–њ—Ц–і—В–≤–µ—А–і–ґ–µ–љ–Њ –і–Њ–Ї—Г–Љ–µ–љ—В–∞–Љ–Є</span></div><div><b>1752</b><span>–љ–∞–є—А–∞–љ—Ц—И–Є–є –≤—Ц–і–Њ–Љ–Є–є –Ј–∞–њ–Є—Б</span></div>`;
+draw();
+requestAnimationFrame(()=>{center('terentii')});
+</script>
+</body>
+</html>
